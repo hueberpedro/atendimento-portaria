@@ -1,0 +1,18 @@
+# Build .NET
+bin/
+obj/
+publish/
+dist/
+.vs/
+*.user
+*.suo
+
+# Dados locais (nunca versionar)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.csv
+*.xlsx
+*.pdf
+*.log
